@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-typing-cycle.svg" alt="Param Pratap · AI Systems · Computer Vision · Applied Data" width="100%">
+  <img src="./assets/profile-animated-scenes.svg" alt="Param Pratap · AI Systems · Computer Vision · Applied Data" width="100%">
 </p>
 
 I’m a **Forward Deployed Software Engineer at UnifyApps**. I build full-stack integrations, AI agents that check their work, and data tools that turn city records into decisions.
