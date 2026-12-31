@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="166" viewBox="0 0 1080 166" role="img" aria-labelledby="title">
+  <title id="title">SatShipNet concept illustration of satellite-based vessel detection</title>
+  <defs>
+    <pattern id="scan-grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#476395" opacity=".45"/></pattern>
+    <clipPath id="frame"><rect x="25" y="21" width="1030" height="124"/></clipPath>
+  </defs>
+  <rect width="1080" height="166" fill="#101116"/>
+  <g clip-path="url(#frame)">
+    <rect x="25" y="21" width="1030" height="124" fill="#111A30"/>
+    <path d="M-15 15 96 35 122 57 183 46 214 79 292 73 319 112 380 140 385 180H-15Z" fill="#20375A" stroke="#6385B9" stroke-width="2"/>
+    <path d="M-22 36 92 57 114 78 169 65 204 99 276 97 304 128 351 151m-363-91 94 18 21 22 61-16 32 37 66-1 33 31" fill="none" stroke="#819CC9" stroke-opacity=".42"/>
+    <rect x="25" y="21" width="1030" height="124" fill="url(#scan-grid)"/>
+    <path d="M508 83H746" stroke="#7FA4FF" stroke-opacity=".76" stroke-dasharray="5 6"/>
+    <rect x="410" y="43" width="98" height="80" stroke="#8BABFF" fill="#365A9A" fill-opacity=".25"/>
+    <rect x="746" y="34" width="262" height="98" stroke="#9DB7FF" fill="#17284D"/>
+    <g fill="#C3D5FF" stroke="#DCE7FF" stroke-width="1.5">
+      <path d="M429 87 470 62 489 58 481 74 439 100Z"/>
+      <path d="M792 104 927 54 962 49 934 72 799 121Z"/>
+    </g>
+    <g fill="none" stroke="#7FA4FF" stroke-width="2">
+      <path d="M746 50v-16h16m230 0h16v16m0 66v16h-16m-230 0h-16v-16"/>
+      <path d="M781 111 765 117m27 2-18 8"/>
+    </g>
+  </g>
+  <rect x="25" y="21" width="1030" height="124" fill="none" stroke="#36476C"/>
+</svg>
