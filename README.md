@@ -4,7 +4,7 @@
 
 I’m a **Forward Deployed Software Engineer at UnifyApps**. I build full-stack integrations, AI agents that check their work, and data tools that turn city records into decisions.
 
-[Selected work](#selected-work) · [Experience](#experience) · [Portfolio source](https://github.com/paramp-ratap/Portfolio) · [All repositories](https://github.com/paramp-ratap?tab=repositories)
+[Selected work](#selected-work) · [Experience](#experience) · [GitHub activity](#github-activity) · [Portfolio source](https://github.com/paramp-ratap/Portfolio) · [All repositories](https://github.com/paramp-ratap?tab=repositories)
 
 ## Selected work
 
@@ -42,3 +42,16 @@ I also explore model alignment through a [from-scratch DPO implementation in pro
 ## Education
 
 **BITS Pilani, K. K. Birla Goa Campus** · B.E. (Hons.) in Computer Science, minor in Data Science · 9.28 CGPA
+
+## GitHub activity
+
+![GitHub stats for Param Pratap showing public repositories, contributions in the last year, and active days in the last year](./assets/github-stats.svg)
+
+### Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake-dark.svg">
+  <img src="./assets/contribution-snake.svg" alt="An animated snake moves across Param Pratap’s GitHub contribution calendar." width="100%">
+</picture>
+
+[View the contribution calendar](https://github.com/paramp-ratap#js-contribution-activity-description)
