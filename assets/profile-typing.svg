@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="330" viewBox="0 0 1080 330" role="img" aria-labelledby="title">
+  <title id="title">Param Pratap — AI Systems · Computer Vision · Applied Data</title>
+  <style>
+    .typing-caret { opacity: 0; }
+    .signal-pulse { opacity: 0; stroke-dasharray: 11 110; }
+    @media (prefers-reduced-motion: no-preference) {
+      .tagline-reveal { animation: type-tagline 2.58s steps(43, end) .2s 1 both; }
+      .typing-caret {
+        animation: move-caret 2.58s steps(43, end) .2s 1 both,
+                   show-caret 2.95s linear .2s 1;
+      }
+      .signal-pulse { animation: travel 3.4s ease-in-out .25s 1 both; }
+    }
+    @keyframes type-tagline {
+      from { width: 0; }
+      to { width: 604px; }
+    }
+    @keyframes move-caret {
+      from { transform: translateX(0); }
+      to { transform: translateX(602px); }
+    }
+    @keyframes show-caret {
+      0%, 92% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    @keyframes travel {
+      0% { stroke-dashoffset: 11; opacity: 0; }
+      20%, 81% { opacity: .96; }
+      100% { stroke-dashoffset: -101; opacity: 0; }
+    }
+  </style>
+  <defs>
+    <clipPath id="tagline-window">
+      <rect class="tagline-reveal" x="57" y="255" width="604" height="39"/>
+    </clipPath>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse" x="708" y="25">
+      <path d="M28 0H0V28" fill="none" stroke="#5976AB" stroke-opacity=".32"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="330" fill="#101116"/>
+  <rect x="708" y="25" width="346" height="280" fill="#12192B" stroke="#36476C"/>
+  <rect x="708" y="25" width="346" height="280" fill="url(#grid)"/>
+  <rect x="25" y="25" width="650" height="280" fill="none" stroke="#3D414D"/>
+  <path d="M25 89h650M25 244h650" stroke="#3D414D"/>
+  <path d="M58 57h26" stroke="#8BABFF" stroke-width="4"/>
+  <text x="99" y="64" fill="#A9BFFF" font-family="Consolas, monospace" font-size="21" font-weight="700" letter-spacing="2">@PARAMP-RATAP</text>
+  <text x="51" y="193" fill="#FFFFFF" font-family="Archivo, Segoe UI, Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-4">Param Pratap</text>
+  <text x="57" y="283" fill="#DEE5F6" font-family="Consolas, monospace" font-size="23" font-weight="600" textLength="602" lengthAdjust="spacingAndGlyphs" clip-path="url(#tagline-window)">AI Systems · Computer Vision · Applied Data</text>
+  <rect class="typing-caret" x="57" y="264" width="2" height="23" rx="1" fill="#A9BFFF"/>
+  <path d="M744 253h47v-52h47v-52h47m0 0h51V97h79M885 149v104h130" fill="none" stroke="#587DE1" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M744 201h47v-52h47V97h47v52h51v52h79" fill="none" stroke="#9DB7FF" stroke-width="3"/>
+  <path class="signal-pulse" d="M744 201h47v-52h47V97h47v52h51v52h79" pathLength="100" fill="none" stroke="#C9DDFF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M885 110l39 39-39 39-39-39z" fill="#2563EB" stroke="#A9BFFF" stroke-width="2"/>
+  <path d="m873 149 9 9 16-19" fill="none" stroke="white" stroke-width="3"/>
+  <g fill="#B9CDFF">
+    <circle cx="744" cy="201" r="5"/><circle cx="791" cy="149" r="5"/><circle cx="838" cy="97" r="5"/>
+    <circle cx="936" cy="201" r="5"/><circle cx="1015" cy="201" r="5"/>
+  </g>
+  <g fill="none" stroke="#8BABFF">
+    <path d="M730 53v-6h6m289 0h7v6m0 226v6h-7m-289 0h-6v-6"/>
+    <circle cx="1015" cy="97" r="5"/><circle cx="1015" cy="253" r="5"/><circle cx="744" cy="253" r="5"/>
+  </g>
+</svg>
