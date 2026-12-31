@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="324" viewBox="0 0 1080 324" role="img" aria-labelledby="title desc">
+  <title id="title">Param Pratap</title>
+  <desc id="desc">AI systems, computer vision, and applied data. A mint orbital diagram on a dark navy grid.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0B1224"/>
+      <stop offset="1" stop-color="#152E40"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#60F3C2" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#60F3C2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#85AECE" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1080" height="324" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="324" fill="url(#background)"/>
+    <rect x="567" width="513" height="324" fill="url(#grid)"/>
+    <ellipse cx="851" cy="163" rx="237" ry="165" fill="url(#glow)"/>
+    <path d="M590 0v324" stroke="#85AECE" opacity=".17"/>
+    <g fill="none" stroke="#67E8BA">
+      <circle cx="851" cy="162" r="124" opacity=".31"/>
+      <circle cx="851" cy="162" r="101" opacity=".22" stroke-dasharray="3 6"/>
+      <circle cx="851" cy="162" r="68" opacity=".35"/>
+      <path d="M700 162h302M851 15v294" opacity=".30" stroke-dasharray="4 6"/>
+      <ellipse cx="851" cy="162" rx="173" ry="49" transform="rotate(-28 851 162)" stroke-width="1.4" opacity=".83"/>
+      <ellipse cx="851" cy="162" rx="152" ry="43" transform="rotate(30 851 162)" stroke="#9CAFF8" opacity=".54"/>
+      <path d="m790 183 25-39 36 18 37-53 37 36" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+    <g fill="#B5FFE3">
+      <circle cx="790" cy="183" r="3"/><circle cx="815" cy="144" r="4"/>
+      <circle cx="851" cy="162" r="6"/><circle cx="888" cy="109" r="4"/>
+      <circle cx="925" cy="145" r="3"/><circle cx="982" cy="87" r="5"/>
+    </g>
+    <path d="M983 87h41m-41 0v-25M701 222h-40m40 0v25" fill="none" stroke="#B5FFE3" opacity=".55"/>
+    <g fill="#98B8CA" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="2">
+      <text x="1017" y="54" text-anchor="end">+</text>
+      <text x="663" y="264">+</text>
+    </g>
+    <path d="M54 79h36" stroke="#70F2BD" stroke-width="3"/>
+    <text x="105" y="85" fill="#A4F9D8" font-family="ui-monospace, Consolas, monospace" font-size="17" font-weight="600" letter-spacing="3">@PARAMP-RATAP</text>
+    <text x="50" y="174" fill="#F4FAFE" font-family="system-ui, Segoe UI, sans-serif" font-size="76" font-weight="750" letter-spacing="-4">Param Pratap</text>
+    <text x="55" y="223" fill="#B9CEDD" font-family="system-ui, Segoe UI, sans-serif" font-size="23" font-weight="500">AI systems · Computer vision · Applied data</text>
+    <path d="M55 264h479" stroke="#A6C5D8" opacity=".23"/>
+  </g>
+  <rect x=".5" y=".5" width="1079" height="323" rx="19.5" fill="none" stroke="#91B5C9" stroke-opacity=".36"/>
+</svg>
