@@ -75,6 +75,38 @@ def languages_card(totals):
     write_card('top-languages.svg', 'Top languages', ', '.join(descriptions), ''.join(rows), height)
 
 
+def trophies_card(repository_count, contributions, active_days):
+    milestones = [
+        (repository_count, (5, 10, 20, 50, 100), 'Public repositories',
+         'M-9-10h16v17H-9zM-9 3H7M-5-5h8'),
+        (contributions, (10, 25, 50, 100, 250, 500, 1000), 'Yearly contributions',
+         'M-9 3-3 9 10-7'),
+        (active_days, (5, 10, 25, 50, 100, 200, 365), 'Yearly active days',
+         'M-10-8h20v17h-20zM-10-2h20M-5-11v6M5-11v6'),
+    ]
+    panels = []
+    descriptions = []
+    for index, (value, thresholds, label, glyph) in enumerate(milestones):
+        earned = max((threshold for threshold in thresholds if value >= threshold), default=0)
+        target = earned or thresholds[0]
+        level = f'{target:,}+' if earned else f'Next: {target:,}'
+        descriptions.append(f'{label}: {level}')
+        left = 24 + 350 * index
+        center = left + 166
+        medal_color = '#8babff' if earned else '#6478a6'
+        panels.append(f'''
+    <rect x="{left}" y="24" width="332" height="170" fill="#151b2c" stroke="#36476c"/>
+    <g transform="translate({center} 70)" fill="none" stroke-linejoin="round">
+      <path d="M-16 13-21 32-7 26 0 33 7 26 21 32 16 13" fill="#253b74" stroke="{medal_color}"/>
+      <path d="M0-28 24-14 24 14 0 28-24 14-24-14Z" fill="#203569" stroke="{medal_color}" stroke-width="2"/>
+      <path d="{glyph}" stroke="#dee5f6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <text x="{center}" y="140" text-anchor="middle" fill="#ffffff" font-size="38" font-weight="800">{level}</text>
+    <text x="{center}" y="173" text-anchor="middle" fill="#dee5f6" font-size="24">{escape(label)}</text>''')
+    write_card('github-trophies.svg', 'GitHub milestone trophies', ', '.join(descriptions),
+               ''.join(panels), 218)
+
+
 def main():
     temp = Path(os.environ['RUNNER_TEMP'])
     pages = json.loads((temp / 'public-repositories.json').read_text(encoding='utf-8'))
@@ -99,6 +131,7 @@ def main():
         (longest, 'Longest in past year · days'),
     ])
     languages_card(primary_languages(repositories))
+    trophies_card(len(repositories), calendar['totalContributions'], len(active_dates))
 
 
 if __name__ == '__main__':
