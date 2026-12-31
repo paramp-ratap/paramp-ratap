@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/profile-graphics.yml"
+      - "scripts/render-profile-cards.py"
   schedule:
     - cron: "23 4 * * *"
   workflow_dispatch:
@@ -34,7 +35,7 @@ jobs:
             assets/contribution-snake.svg?palette=github-light&color_snake=#1d4ed8&color_dots=#ebeff8,#c4d5fc,#89a9f4,#527fe0,#234ea9
             assets/contribution-snake-dark.svg?palette=github-dark&color_snake=#b5caff&color_dots=#222c46,#2b4278,#3d62ae,#5787e8,#8eafff
 
-      - name: Create public stats card
+      - name: Create public activity cards
         env:
           GH_TOKEN: ${{ github.token }}
           PROFILE_OWNER: ${{ github.repository_owner }}
@@ -46,52 +47,15 @@ jobs:
                 contributionsCollection {
                   contributionCalendar {
                     totalContributions
-                    weeks { contributionDays { contributionCount } }
+                    weeks { contributionDays { date contributionCount } }
                   }
                 }
               }
             }
           ' > "$RUNNER_TEMP/contribution-calendar.json"
+          python3 scripts/render-profile-cards.py
           python3 - <<'PY'
-          import json
-          import os
           from pathlib import Path
-
-          temp = Path(os.environ['RUNNER_TEMP'])
-          pages = json.loads((temp / 'public-repositories.json').read_text())
-          repositories = [repo for page in pages for repo in page if not repo['private']]
-          payload = json.loads((temp / 'contribution-calendar.json').read_text())
-          calendar = payload['data']['user']['contributionsCollection']['contributionCalendar']
-          active_days = sum(
-              day['contributionCount'] > 0
-              for week in calendar['weeks']
-              for day in week['contributionDays']
-          )
-
-          metrics = [
-              (len(repositories), 'Public repositories'),
-              (calendar['totalContributions'], 'Yearly contributions'),
-              (active_days, 'Yearly active days'),
-          ]
-          description = ', '.join(f'{value:,} {label.lower()}' for value, label in metrics)
-          panels = []
-          for index, (value, label) in enumerate(metrics):
-              left = 24 + 350 * index
-              panels.append(f'''
-            <rect x="{left}" y="24" width="332" height="136" fill="#151b2c" stroke="#36476c"/>
-            <path d="M{left + 24} 47h27" stroke="#8babff" stroke-width="4"/>
-            <text x="{left + 24}" y="98" fill="#ffffff" font-size="46" font-weight="800">{value:,}</text>
-            <text x="{left + 24}" y="135" fill="#dee5f6" font-size="26">{label}</text>''')
-
-          card = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="184" viewBox="0 0 1080 184" role="img" aria-labelledby="title desc">
-            <title id="title">Public GitHub statistics</title>
-            <desc id="desc">{description}</desc>
-            <rect width="1080" height="184" fill="#101116"/>
-            <g font-family="Segoe UI, Arial, sans-serif">{''.join(panels)}
-            </g>
-          </svg>
-          '''
-          Path('assets/github-stats.svg').write_text(card, encoding='utf-8')
 
           # Keep the contribution grid visible for readers who prefer reduced motion.
           for path in Path('assets').glob('contribution-snake*.svg'):
@@ -105,7 +69,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- assets/github-stats.svg assets/contribution-snake.svg assets/contribution-snake-dark.svg
+          git add -- assets/github-stats.svg assets/top-languages.svg assets/github-streak.svg assets/contribution-snake.svg assets/contribution-snake-dark.svg
           if git diff --cached --quiet; then
             exit 0
           fi
