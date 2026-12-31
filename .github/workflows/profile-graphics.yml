@@ -40,7 +40,18 @@ jobs:
           PROFILE_OWNER: ${{ github.repository_owner }}
         run: |
           gh api --paginate --slurp "users/$PROFILE_OWNER/repos?type=owner&per_page=100" > "$RUNNER_TEMP/public-repositories.json"
-          gh api "users/$PROFILE_OWNER" > "$RUNNER_TEMP/public-profile.json"
+          gh api graphql -f login="$PROFILE_OWNER" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    totalContributions
+                    weeks { contributionDays { contributionCount } }
+                  }
+                }
+              }
+            }
+          ' > "$RUNNER_TEMP/contribution-calendar.json"
           python3 - <<'PY'
           import json
           import os
@@ -49,12 +60,18 @@ jobs:
           temp = Path(os.environ['RUNNER_TEMP'])
           pages = json.loads((temp / 'public-repositories.json').read_text())
           repositories = [repo for page in pages for repo in page if not repo['private']]
-          profile = json.loads((temp / 'public-profile.json').read_text())
+          payload = json.loads((temp / 'contribution-calendar.json').read_text())
+          calendar = payload['data']['user']['contributionsCollection']['contributionCalendar']
+          active_days = sum(
+              day['contributionCount'] > 0
+              for week in calendar['weeks']
+              for day in week['contributionDays']
+          )
 
           metrics = [
               (len(repositories), 'Public repositories'),
-              (sum(repo['stargazers_count'] for repo in repositories), 'Stars on public repos'),
-              (profile['followers'], 'Followers'),
+              (calendar['totalContributions'], 'Contributions in the last year'),
+              (active_days, 'Active days in the last year'),
           ]
           description = ', '.join(f'{value:,} {label.lower()}' for value, label in metrics)
           panels = []
