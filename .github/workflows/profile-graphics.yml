@@ -70,8 +70,8 @@ jobs:
 
           metrics = [
               (len(repositories), 'Public repositories'),
-              (calendar['totalContributions'], 'Contributions in the last year'),
-              (active_days, 'Active days in the last year'),
+              (calendar['totalContributions'], 'Yearly contributions'),
+              (active_days, 'Yearly active days'),
           ]
           description = ', '.join(f'{value:,} {label.lower()}' for value, label in metrics)
           panels = []
