@@ -47,6 +47,18 @@ I also explore model alignment through a [from-scratch DPO implementation in pro
 
 ![GitHub stats for Param Pratap showing public repositories, contributions in the last year, and active days in the last year](./assets/github-stats.svg)
 
+### Top languages
+
+![Top primary languages by repository count](./assets/top-languages.svg)
+
+Ranked by primary language across public repositories I own, excluding forks.
+
+### Contribution streak
+
+![Current and longest GitHub contribution streaks in days](./assets/github-streak.svg)
+
+Based on consecutive contribution days over the past year.
+
 ### Contribution snake
 
 <picture>
