@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner-v2.svg" alt="Param Pratap · AI systems, computer vision, and applied data" width="100%">
+  <img src="./assets/profile-signal.svg" alt="Param Pratap · AI systems, computer vision, and applied data" width="100%">
 </p>
 
 I’m a **Forward Deployed Software Engineer at UnifyApps**. I build full-stack integrations, AI agents that check their work, and data tools that turn city records into decisions.
@@ -12,15 +12,22 @@ I’m a **Forward Deployed Software Engineer at UnifyApps**. I build full-stack 
 
 An agent harness for long engineering tasks. Before submission, it checks that the deliverables open and independently re-derives key calculations.
 
+[![proofloop workflow: survey the task, solve it, check the files, and review calculations](./assets/proofloop-workflow.svg)](https://github.com/paramp-ratap/proofloop)
+
 ### [ParkSight](https://github.com/paramp-ratap/ParkSight) · Parking congestion intelligence
 
 Turns **298,450 Bengaluru traffic violation records** into a 3D map of parking hotspots with explainable congestion scores.
 
 <a href="https://github.com/paramp-ratap/ParkSight">
-  <img src="./assets/parksight-hotspots.svg" alt="Explore ParkSight on GitHub. The illustration shows parking hotspots as raised hexagons." width="100%">
+  <img src="./assets/parksight-scan.svg" alt="Explore ParkSight on GitHub. The illustration shows parking hotspots as raised hexagons." width="100%">
 </a>
 
-- **[SatShipNet](https://github.com/paramp-ratap/SatelliteNet)** · Compares YOLO and transformer-based detectors for finding ships in satellite imagery.
+### [SatShipNet](https://github.com/paramp-ratap/SatelliteNet) · Ship detection from orbit
+
+Compares YOLO and transformer-based detectors for finding ships in satellite imagery.
+
+[![SatShipNet concept illustration showing a ship detected near a coastline](./assets/satshipnet-detection.svg)](https://github.com/paramp-ratap/SatelliteNet)
+
 - **[StoreOps](https://github.com/paramp-ratap/storeops)** · Brings SKU finance, natural-language SQL, and pizza image inspection into one retail operations demo.
 - **[EventFlow](https://github.com/paramp-ratap/event-congition)** · Uses **8,173+ historical traffic events** to forecast congestion, clearance times, and road closures.
 
