@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="218" viewBox="0 0 1080 218" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub milestone trophies</title>
+  <desc id="desc">Public repositories: 20+, Yearly contributions: 50+, Yearly active days: 10+</desc>
+  <rect width="1080" height="218" fill="#101116"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="24" y="24" width="332" height="170" fill="#151b2c" stroke="#36476c"/>
+    <g transform="translate(190 70)" fill="none" stroke-linejoin="round">
+      <path d="M-16 13-21 32-7 26 0 33 7 26 21 32 16 13" fill="#253b74" stroke="#8babff"/>
+      <path d="M0-28 24-14 24 14 0 28-24 14-24-14Z" fill="#203569" stroke="#8babff" stroke-width="2"/>
+      <path d="M-9-10h16v17H-9zM-9 3H7M-5-5h8" stroke="#dee5f6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <text x="190" y="140" text-anchor="middle" fill="#ffffff" font-size="38" font-weight="800">20+</text>
+    <text x="190" y="173" text-anchor="middle" fill="#dee5f6" font-size="24">Public repositories</text>
+    <rect x="374" y="24" width="332" height="170" fill="#151b2c" stroke="#36476c"/>
+    <g transform="translate(540 70)" fill="none" stroke-linejoin="round">
+      <path d="M-16 13-21 32-7 26 0 33 7 26 21 32 16 13" fill="#253b74" stroke="#8babff"/>
+      <path d="M0-28 24-14 24 14 0 28-24 14-24-14Z" fill="#203569" stroke="#8babff" stroke-width="2"/>
+      <path d="M-9 3-3 9 10-7" stroke="#dee5f6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <text x="540" y="140" text-anchor="middle" fill="#ffffff" font-size="38" font-weight="800">50+</text>
+    <text x="540" y="173" text-anchor="middle" fill="#dee5f6" font-size="24">Yearly contributions</text>
+    <rect x="724" y="24" width="332" height="170" fill="#151b2c" stroke="#36476c"/>
+    <g transform="translate(890 70)" fill="none" stroke-linejoin="round">
+      <path d="M-16 13-21 32-7 26 0 33 7 26 21 32 16 13" fill="#253b74" stroke="#8babff"/>
+      <path d="M0-28 24-14 24 14 0 28-24 14-24-14Z" fill="#203569" stroke="#8babff" stroke-width="2"/>
+      <path d="M-10-8h20v17h-20zM-10-2h20M-5-11v6M5-11v6" stroke="#dee5f6" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <text x="890" y="140" text-anchor="middle" fill="#ffffff" font-size="38" font-weight="800">10+</text>
+    <text x="890" y="173" text-anchor="middle" fill="#dee5f6" font-size="24">Yearly active days</text>
+  </g>
+</svg>
