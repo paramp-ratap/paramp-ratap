@@ -2,7 +2,7 @@
   <img src="./assets/profile-banner.svg" alt="Param Pratap · AI systems, computer vision, and applied data" width="100%">
 </p>
 
-I build AI agents that check their work, vision systems that find ships, and data tools that turn city records into decisions.
+I'm a **Forward Deployed Software Engineer at UnifyApps**. I build full-stack integrations, AI agents that check their work, and data tools that turn city records into decisions.
 
 [Portfolio source](https://github.com/paramp-ratap/Portfolio) · [All repositories ↗](https://github.com/paramp-ratap?tab=repositories)
 
@@ -14,5 +14,23 @@ I build AI agents that check their work, vision systems that find ships, and dat
 | **[ParkSight ↗](https://github.com/paramp-ratap/ParkSight)** | Turns **298,450 Bengaluru traffic violation records** into a 3D map of parking hotspots with explainable congestion scores. |
 | **[SatShipNet ↗](https://github.com/paramp-ratap/SatelliteNet)** | Compares YOLO and transformer-based detectors for finding ships in satellite imagery. |
 | **[StoreOps ↗](https://github.com/paramp-ratap/storeops)** | Brings SKU finance, natural-language SQL, and pizza image inspection into one retail operations demo. |
+| **[EventFlow ↗](https://github.com/paramp-ratap/event-congition)** | Uses **8,173+ historical traffic events** to forecast congestion, clearance times, and road closures. |
 
 I also explore model alignment through a [from-scratch DPO implementation in progress](https://github.com/paramp-ratap/direct-preference-optimization-dpo-from-scratch).
+
+## Experience
+
+- **UnifyApps · Forward Deployed Software Engineer** — Build and deploy full-stack integrations and automation workflows with APIs, databases, and cloud services.
+- **Flipkart · Software Development Intern** — Built a Node.js MCP server for incident classification and shipped React and TypeScript audit features.
+- **Microsoft · Software Engineering Intern** — Built .NET Azure Functions and a Python pipeline to detect anomalies in fleet upgrades, then used a retrieval-augmented agent to investigate likely root causes.
+- **Indian Institute of Remote Sensing · Research Intern** — Benchmarked YOLO and transformer-based ship detectors on satellite imagery for precision, recall, and computational cost.
+
+## Technical toolkit
+
+**Languages** · Python, C++, SQL, JavaScript, TypeScript, Go  
+**Application and cloud development** · React, FastAPI, Node.js, .NET, Azure, Docker, Kubernetes  
+**AI and data** · MCP, LangChain, PyTorch, scikit-learn, DuckDB, H3
+
+## Education
+
+**BITS Pilani, K. K. Birla Goa Campus** · B.E. (Hons.) in Computer Science, minor in Data Science · 9.28 CGPA
