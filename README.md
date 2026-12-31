@@ -59,6 +59,12 @@ Ranked by primary language across public repositories I own, excluding forks.
 
 Based on consecutive contribution days over the past year.
 
+### GitHub trophies
+
+![Milestone trophies for public repositories, yearly contributions, and yearly active days](./assets/github-trophies.svg)
+
+Custom trophies based on milestones in my public GitHub activity.
+
 ### Contribution snake
 
 <picture>
