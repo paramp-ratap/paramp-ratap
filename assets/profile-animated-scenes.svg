@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="330" viewBox="0 0 1080 330" role="img" aria-labelledby="title">
+  <title id="title">Param Pratap — AI Systems · Computer Vision · Applied Data</title>
+  <style>
+    .rotating-tagline, .typing-caret, .animated-diagrams { display: none; }
+    .network-pulse { stroke-dasharray: 13 116; }
+    .chart-bar { transform-box: fill-box; transform-origin: center bottom; }
+    .ai-systems { --delay: 0s; --letters: 10; --distance: 140px; }
+    .computer-vision { --delay: -6s; --letters: 15; --distance: 210px; }
+    .applied-data { --delay: -3s; --letters: 12; --distance: 168px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .static-tagline, .static-diagram { display: none; }
+      .rotating-tagline, .typing-caret, .animated-diagrams { display: inline; }
+      .tagline-reveal { animation: type-tagline 9s steps(var(--letters), end) var(--delay) infinite; }
+      .typing-caret {
+        animation: move-caret 9s steps(var(--letters), end) var(--delay) infinite,
+                   show-caret 9s step-end var(--delay) infinite;
+      }
+      .diagram { animation: reveal-diagram 9s ease-in-out var(--delay) infinite; }
+      .phase-indicator { animation: mark-phase 9s step-end var(--delay) infinite; }
+      .network-pulse { animation: pulse-network 9s linear var(--delay) infinite; }
+      .vision-scan { animation: scan-frame 9s ease-in-out var(--delay) infinite; }
+      .chart-bar { animation: grow-bar 9s ease-out calc(var(--delay) + var(--stagger)) infinite; }
+    }
+    @keyframes type-tagline {
+      0%, 32.222%, 100% { width: 0; }
+      13.333%, 24.444% { width: calc(var(--distance) + 2px); }
+    }
+    @keyframes move-caret {
+      0%, 32.222%, 100% { transform: translateX(0); }
+      13.333%, 24.444% { transform: translateX(var(--distance)); }
+    }
+    @keyframes show-caret {
+      0% { opacity: 1; }
+      32.222%, 100% { opacity: 0; }
+    }
+    @keyframes reveal-diagram {
+      0% { opacity: 0; transform: translateY(8px); }
+      5%, 26% { opacity: 1; transform: translateY(0); }
+      33.333%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes mark-phase {
+      0% { opacity: 1; }
+      33.333%, 100% { opacity: 0; }
+    }
+    @keyframes pulse-network {
+      0% { stroke-dashoffset: 13; opacity: 0; }
+      4% { opacity: 1; }
+      29%, 100% { stroke-dashoffset: -101; opacity: 0; }
+    }
+    @keyframes scan-frame {
+      0% { transform: translateY(0); opacity: 0; }
+      6%, 23% { opacity: .9; }
+      30%, 100% { transform: translateY(106px); opacity: 0; }
+    }
+    @keyframes grow-bar {
+      0%, 33.333%, 100% { transform: scaleY(.08); }
+      15%, 27% { transform: scaleY(1); }
+    }
+  </style>
+  <defs>
+    <clipPath id="type-ai-systems">
+      <rect class="tagline-reveal ai-systems" x="57" y="255" width="0" height="39"/>
+    </clipPath>
+    <clipPath id="type-computer-vision">
+      <rect class="tagline-reveal computer-vision" x="57" y="255" width="0" height="39"/>
+    </clipPath>
+    <clipPath id="type-applied-data">
+      <rect class="tagline-reveal applied-data" x="57" y="255" width="0" height="39"/>
+    </clipPath>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse" x="708" y="25">
+      <path d="M28 0H0V28" fill="none" stroke="#5976AB" stroke-opacity=".32"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="330" fill="#101116"/>
+  <rect x="708" y="25" width="346" height="280" fill="#12192B" stroke="#36476C"/>
+  <rect x="708" y="25" width="346" height="280" fill="url(#grid)"/>
+  <rect x="25" y="25" width="650" height="280" fill="none" stroke="#3D414D"/>
+  <path d="M25 89h650M25 244h650" stroke="#3D414D"/>
+  <path d="M58 57h26" stroke="#8BABFF" stroke-width="4"/>
+  <text x="99" y="64" fill="#A9BFFF" font-family="Consolas, monospace" font-size="21" font-weight="700" letter-spacing="2">@PARAMP-RATAP</text>
+  <text x="51" y="193" fill="#FFFFFF" font-family="Archivo, Segoe UI, Arial, sans-serif" font-size="96" font-weight="800" letter-spacing="-4">Param Pratap</text>
+  <g fill="#DEE5F6" font-family="Consolas, monospace" font-size="23" font-weight="600">
+    <text class="static-tagline" x="57" y="283" textLength="602" lengthAdjust="spacingAndGlyphs">AI Systems · Computer Vision · Applied Data</text>
+    <g class="rotating-tagline" aria-hidden="true">
+      <text x="57" y="283" textLength="140" lengthAdjust="spacingAndGlyphs" clip-path="url(#type-ai-systems)">AI Systems</text>
+      <rect class="typing-caret ai-systems" x="57" y="264" width="2" height="23" rx="1" fill="#A9BFFF"/>
+      <text x="57" y="283" textLength="210" lengthAdjust="spacingAndGlyphs" clip-path="url(#type-computer-vision)">Computer Vision</text>
+      <rect class="typing-caret computer-vision" x="57" y="264" width="2" height="23" rx="1" fill="#A9BFFF"/>
+      <text x="57" y="283" textLength="168" lengthAdjust="spacingAndGlyphs" clip-path="url(#type-applied-data)">Applied Data</text>
+      <rect class="typing-caret applied-data" x="57" y="264" width="2" height="23" rx="1" fill="#A9BFFF"/>
+    </g>
+  </g>
+  <g class="static-diagram" aria-hidden="true">
+    <path d="M744 253h47v-52h47v-52h47m0 0h51V97h79M885 149v104h130" fill="none" stroke="#587DE1" stroke-width="2" stroke-dasharray="5 5"/>
+    <path d="M744 201h47v-52h47V97h47v52h51v52h79" fill="none" stroke="#9DB7FF" stroke-width="3"/>
+    <path d="M885 110l39 39-39 39-39-39z" fill="#2563EB" stroke="#A9BFFF" stroke-width="2"/>
+    <path d="m873 149 9 9 16-19" fill="none" stroke="white" stroke-width="3"/>
+    <g fill="#B9CDFF">
+      <circle cx="744" cy="201" r="5"/><circle cx="791" cy="149" r="5"/><circle cx="838" cy="97" r="5"/>
+      <circle cx="936" cy="201" r="5"/><circle cx="1015" cy="201" r="5"/>
+    </g>
+    <g fill="none" stroke="#8BABFF">
+      <path d="M730 53v-6h6m289 0h7v6m0 226v6h-7m-289 0h-6v-6"/>
+      <circle cx="1015" cy="97" r="5"/><circle cx="1015" cy="253" r="5"/><circle cx="744" cy="253" r="5"/>
+    </g>
+  </g>
+  <g class="animated-diagrams" aria-hidden="true">
+    <g transform="translate(708 25)">
+      <g class="diagram ai-systems" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M53 79h48v31m0 46v51h52M172 138h41v48h67M172 138v70h108" stroke="#587DE1" stroke-width="2" stroke-dasharray="4 6"/>
+        <path d="M53 156h48v-46h43l28 28 41-61h67" stroke="#8BABFF" stroke-width="2.5"/>
+        <path class="network-pulse" d="M53 156h48v-46h43l28 28 41-61h67" pathLength="100" stroke="#D8E5FF" stroke-width="5"/>
+        <path d="m172 113 25 25-25 25-25-25z" fill="#224998" stroke="#A9BFFF" stroke-width="2"/>
+        <circle cx="172" cy="138" r="6" fill="#D8E5FF"/>
+        <g fill="#9DB7FF">
+          <circle cx="53" cy="79" r="4"/><circle cx="53" cy="156" r="4"/><circle cx="101" cy="110" r="5"/>
+          <circle cx="153" cy="207" r="4"/><circle cx="280" cy="77" r="5"/><circle cx="280" cy="186" r="4"/><circle cx="280" cy="208" r="4"/>
+        </g>
+      </g>
+      <g class="diagram computer-vision" fill="none">
+        <rect x="55" y="55" width="236" height="158" rx="4" fill="#17264A" stroke="#5875AD"/>
+        <path d="M55 159h48l23-29 43 10 30-47 47-17 45 24M55 177h54l24-27 42 10 35-43 41-16 40 22" stroke="#7894CC" stroke-opacity=".45"/>
+        <path d="M80 95V76h19m148 0h19v19m0 80v19h-19m-148 0H80v-19" stroke="#9DB7FF" stroke-width="2.5"/>
+        <rect x="137" y="104" width="78" height="62" rx="2" fill="#3266CF" fill-opacity=".23" stroke="#93B0FF" stroke-width="2"/>
+        <path d="M157 146l34-22 7-2-4 8-31 21z" fill="#BECFFF"/>
+        <g class="vision-scan">
+          <rect x="70" y="77" width="206" height="12" fill="#6C9CFF" opacity=".16"/>
+          <path d="M70 83h206" stroke="#C2D6FF" stroke-width="2"/>
+        </g>
+      </g>
+      <g class="diagram applied-data">
+        <path d="M62 63v144h228M62 170h228M62 133h228M62 96h228" fill="none" stroke="#6B86C2" stroke-width="1" opacity=".67"/>
+        <rect class="chart-bar" style="--stagger: 0s" x="83" y="155" width="30" height="51" rx="3" fill="#4168B5"/>
+        <rect class="chart-bar" style="--stagger: .12s" x="135" y="130" width="30" height="76" rx="3" fill="#597FD2"/>
+        <rect class="chart-bar" style="--stagger: .24s" x="187" y="111" width="30" height="95" rx="3" fill="#7196EC"/>
+        <rect class="chart-bar" style="--stagger: .36s" x="239" y="78" width="30" height="128" rx="3" fill="#A9BFFF"/>
+      </g>
+      <g fill="#3D5483">
+        <rect x="132" y="250" width="20" height="4" rx="2"/><rect x="163" y="250" width="20" height="4" rx="2"/>
+        <rect x="194" y="250" width="20" height="4" rx="2"/>
+      </g>
+      <g fill="#B9CDFF">
+        <rect class="phase-indicator ai-systems" x="132" y="250" width="20" height="4" rx="2"/>
+        <rect class="phase-indicator computer-vision" x="163" y="250" width="20" height="4" rx="2"/>
+        <rect class="phase-indicator applied-data" x="194" y="250" width="20" height="4" rx="2"/>
+      </g>
+    </g>
+  </g>
+</svg>
