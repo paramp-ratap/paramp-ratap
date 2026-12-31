@@ -1,6 +1,5 @@
 import json
 import os
-import subprocess
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -48,24 +47,14 @@ def calculate_streaks(active_dates, today):
     return current, longest
 
 
-def language_totals(repositories):
-    totals = Counter()
-    for repo in repositories:
-        if repo['fork'] or not repo['language']:
-            continue
-        payload = subprocess.check_output(
-            ['gh', 'api', f"repos/{repo['full_name']}/languages"],
-            text=True,
-            encoding='utf-8',
-        )
-        totals.update(json.loads(payload))
-    return totals
+def primary_languages(repositories):
+    return Counter(repo['language'] for repo in repositories if not repo['fork'] and repo['language'])
 
 
 def languages_card(totals):
-    total_bytes = sum(totals.values())
+    total_repositories = sum(totals.values())
     leaders = sorted(totals.items(), key=lambda item: (-item[1], item[0]))[:5]
-    if not leaders or not total_bytes:
+    if not leaders or not total_repositories:
         message = 'No languages detected in public source repositories.'
         write_card('top-languages.svg', 'Top languages', message,
                    f'<text x="48" y="70" fill="#dee5f6" font-size="26">{message}</text>', 110)
@@ -74,16 +63,15 @@ def languages_card(totals):
     height = 56 + 49 * len(leaders)
     rows = [f'<rect x="24" y="24" width="1032" height="{height - 48}" fill="#151b2c" stroke="#36476c"/>']
     descriptions = []
-    for index, (language, size) in enumerate(leaders):
+    for index, (language, count) in enumerate(leaders):
         y = 61 + 49 * index
-        percent = size / total_bytes * 100
-        share = '<0.1%' if 0 < percent < 0.1 else f'{percent:.1f}%'
-        descriptions.append(f'{language} {share}')
+        label = f"{count:,} {'repo' if count == 1 else 'repos'}"
+        descriptions.append(f'{language}: {label}')
         rows.append(f'''
     <text x="48" y="{y + 8}" fill="#ffffff" font-size="26" font-weight="600">{escape(language)}</text>
     <rect x="420" y="{y - 6}" width="452" height="12" rx="6" fill="#283657"/>
-    <rect x="420" y="{y - 6}" width="{452 * size / total_bytes:.2f}" height="12" rx="6" fill="#8babff"/>
-    <text x="1032" y="{y + 8}" fill="#dee5f6" font-size="26" text-anchor="end">{escape(share)}</text>''')
+    <rect x="420" y="{y - 6}" width="{452 * count / total_repositories:.2f}" height="12" rx="6" fill="#8babff"/>
+    <text x="1032" y="{y + 8}" fill="#dee5f6" font-size="26" text-anchor="end">{label}</text>''')
     write_card('top-languages.svg', 'Top languages', ', '.join(descriptions), ''.join(rows), height)
 
 
@@ -110,7 +98,7 @@ def main():
         (current, 'Current streak · days'),
         (longest, 'Longest in past year · days'),
     ])
-    languages_card(language_totals(repositories))
+    languages_card(primary_languages(repositories))
 
 
 if __name__ == '__main__':
