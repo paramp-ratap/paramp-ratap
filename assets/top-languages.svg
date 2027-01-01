@@ -1,27 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="301" viewBox="0 0 1080 301" role="img" aria-labelledby="title desc">
   <title id="title">Top languages</title>
-  <desc id="desc">Python: 7 repos, Jupyter Notebook: 3 repos, C++: 1 repo, CSS: 1 repo, HTML: 1 repo</desc>
+  <desc id="desc">Python: 7 repos, Jupyter Notebook: 3 repos, TypeScript: 3 repos, C++: 1 repo, CSS: 1 repo</desc>
   <rect width="1080" height="301" fill="#101116"/>
   <g font-family="Segoe UI, Arial, sans-serif"><rect x="24" y="24" width="1032" height="253" fill="#151b2c" stroke="#36476c"/>
     <text x="48" y="69" fill="#ffffff" font-size="26" font-weight="600">Python</text>
     <rect x="420" y="55" width="452" height="12" rx="6" fill="#283657"/>
-    <rect x="420" y="55" width="197.75" height="12" rx="6" fill="#8babff"/>
+    <rect x="420" y="55" width="175.78" height="12" rx="6" fill="#8babff"/>
     <text x="1032" y="69" fill="#dee5f6" font-size="26" text-anchor="end">7 repos</text>
     <text x="48" y="118" fill="#ffffff" font-size="26" font-weight="600">Jupyter Notebook</text>
     <rect x="420" y="104" width="452" height="12" rx="6" fill="#283657"/>
-    <rect x="420" y="104" width="84.75" height="12" rx="6" fill="#8babff"/>
+    <rect x="420" y="104" width="75.33" height="12" rx="6" fill="#8babff"/>
     <text x="1032" y="118" fill="#dee5f6" font-size="26" text-anchor="end">3 repos</text>
-    <text x="48" y="167" fill="#ffffff" font-size="26" font-weight="600">C++</text>
+    <text x="48" y="167" fill="#ffffff" font-size="26" font-weight="600">TypeScript</text>
     <rect x="420" y="153" width="452" height="12" rx="6" fill="#283657"/>
-    <rect x="420" y="153" width="28.25" height="12" rx="6" fill="#8babff"/>
-    <text x="1032" y="167" fill="#dee5f6" font-size="26" text-anchor="end">1 repo</text>
-    <text x="48" y="216" fill="#ffffff" font-size="26" font-weight="600">CSS</text>
+    <rect x="420" y="153" width="75.33" height="12" rx="6" fill="#8babff"/>
+    <text x="1032" y="167" fill="#dee5f6" font-size="26" text-anchor="end">3 repos</text>
+    <text x="48" y="216" fill="#ffffff" font-size="26" font-weight="600">C++</text>
     <rect x="420" y="202" width="452" height="12" rx="6" fill="#283657"/>
-    <rect x="420" y="202" width="28.25" height="12" rx="6" fill="#8babff"/>
+    <rect x="420" y="202" width="25.11" height="12" rx="6" fill="#8babff"/>
     <text x="1032" y="216" fill="#dee5f6" font-size="26" text-anchor="end">1 repo</text>
-    <text x="48" y="265" fill="#ffffff" font-size="26" font-weight="600">HTML</text>
+    <text x="48" y="265" fill="#ffffff" font-size="26" font-weight="600">CSS</text>
     <rect x="420" y="251" width="452" height="12" rx="6" fill="#283657"/>
-    <rect x="420" y="251" width="28.25" height="12" rx="6" fill="#8babff"/>
+    <rect x="420" y="251" width="25.11" height="12" rx="6" fill="#8babff"/>
     <text x="1032" y="265" fill="#dee5f6" font-size="26" text-anchor="end">1 repo</text>
   </g>
 </svg>
